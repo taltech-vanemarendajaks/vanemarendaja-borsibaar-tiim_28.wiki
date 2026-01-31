@@ -27,6 +27,13 @@ The purpose of this test plan is to ensure the quality of the Börsibaar applica
 Specific testing objectives are as follows:
 | No. | Objective | Description |
 |-----|-----------|-------------|
+| 1 | Functionality Testing | Ensure that all core functions (warehouse management, sales, dynamic pricing, authentication) work as required |
+| 2 | Database Integrity | Verify that the database maintains data integrity and consistency across all operations |
+| 3 | Security Testing | Verify that authentication, authorization, and organization isolation are working correctly |
+| 4 | Performance Testing | Evaluate system performance under high load, especially with dynamic pricing and concurrent transactions |
+| 5 | User Interface Usability | Ensure that the frontend is intuitive and responsive |
+| 6 | Integration Testing | Verify that the frontend, backend, and database communicate correctly |
+| 7 | Regression Prevention | Ensure that new changes do not break existing functionality |
 ---
 
 ## 2. Test Scope
