@@ -31,6 +31,8 @@ Specific testing objectives are as follows:
 
 ## 2. Test Scope
 
+The test scope clearly defines which parts and functionalities of the application are included in testing and which are excluded.
+
 ### 2.1 In Scope
 
 - Mis on testimise sees.
@@ -45,6 +47,7 @@ Specific testing objectives are as follows:
 
 ### 3.1 Strategy
 
+We use a combined approach that includes both manual and automated testing. According to testing principles, it is important to start testing as early as possible, since the cost of fixing defects increases exponentially in later phases
 ### 3.2 Test Design Techniques
 
 ### 3.3 Test Data
