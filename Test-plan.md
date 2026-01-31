@@ -54,6 +54,7 @@ The test scope clearly defines which parts and functionalities of the applicatio
 | **API Endpoints** | All REST API endpoints (positive and negative scenarios) |
 
 ### 2.2 Out of Scope
+|Field|Description|
 |--------|---------------|
 | **Google OAuth2 service internal logic** | Third-party service whose testing is outside our control. |
 | **Stress Testing** | Extreme load testing requires specialized tools and resources not included in this project scope. |
