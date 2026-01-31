@@ -41,7 +41,8 @@ Specific testing objectives are as follows:
 The test scope clearly defines which parts and functionalities of the application are included in testing and which are excluded.
 
 ### 2.1 In Scope
-
+| Module | Functionality | 
+|--------|---------------|
 | **Authentication** | Google OAuth2 login, JWT token management, session handling |  
 | **User Management** | User onboarding, profile management | 
 | **Organizations** | CRUD operations for organizations, organization selection | 
