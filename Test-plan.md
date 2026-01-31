@@ -18,8 +18,15 @@
 
 ### 1.1 Background
 
+Börsibaar is a full-stack web application. The Application enables inventory management, transaction tracking and dynamic prices.  Drink prices change in real-time - based on demand, just like in stock market. The system consists of a Spring Boot backend (Java 21), a Next.js frontend (TypeScript), and a PostgreSQL database
+
 ### 1.2 Testing Objectives
 
+The purpose of this test plan is to ensure the quality of the Börsibaar application and its compliance with requirements. Testing is a way to assess software quality and reduce the risk of software failures. 
+
+Specific testing objectives are as follows:
+| No. | Objective | Description |
+|-----|-----------|-------------|
 ---
 
 ## 2. Test Scope
