@@ -54,7 +54,7 @@ The test scope clearly defines which parts and functionalities of the applicatio
 | **API Endpoints** | All REST API endpoints (positive and negative scenarios) |
 
 ### 2.2 Out of Scope
-
+|--------|---------------|
 | **Google OAuth2 service internal logic** | Third-party service whose testing is outside our control. |
 | **Stress Testing** | Extreme load testing requires specialized tools and resources not included in this project scope. |
 | **Infrastructure Testing** | Testing of servers, network connections, and operating systems is outside the application testing scope. |
@@ -86,24 +86,24 @@ We use a combined approach that includes both manual and automated testing. Acco
 
 #### 3.2.1 Black-box techniques
 
-- **Equivalence class distribution**
+**Equivalence class distribution**
 - Price inputs: negative, zero, positive, very large
 - Quantities: negative, zero, positive, more than stock
 - String lengths: empty, normal, max length, too long
 
-- **Boundary Value Analysis**
+**Boundary Value Analysis**
 - Price boundaries: minPrice, minPrice-0.01, maxPrice, maxPrice+0.01
 - Quantity boundaries: 0, 1, stock, stock+1
 - String lengths: 0, 1, 120 (max), 121
 
-- **Decision tables**
+**Decision tables**
 - User roles and allowed operations
 - Price correction under different conditions
 
 #### 3.2.2 White-box techniques
 
-- **Code coverage** (goal: >80% actual coverage)
-- **Path coverage** for critical functions (sales, price changes)
+**Code coverage** (goal: >80% actual coverage)
+**Path coverage** for critical functions (sales, price changes)
 
 ### 3.3 Test Data
 
