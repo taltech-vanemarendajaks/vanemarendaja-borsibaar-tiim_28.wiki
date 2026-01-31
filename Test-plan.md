@@ -104,6 +104,7 @@ We use a combined approach that includes both manual and automated testing. Acco
 #### 3.2.2 White-box techniques
 
 **Code coverage** (goal: >80% actual coverage)
+
 **Path coverage** for critical functions (sales, price changes)
 
 ### 3.3 Test Data
