@@ -83,7 +83,9 @@ We use a combined approach that includes both manual and automated testing. Acco
 - **UI tests ?????  E2E
 
 ### 3.2 Test Design Techniques
+
 #### 3.2.1 Black-box techniques
+
 - **Equivalence class distribution**
 - Price inputs: negative, zero, positive, very large
 - Quantities: negative, zero, positive, more than stock
@@ -99,12 +101,10 @@ We use a combined approach that includes both manual and automated testing. Acco
 - Price correction under different conditions
 
 #### 3.2.2 White-box techniques
+
 - **Code coverage** (goal: >80% actual coverage)
 - **Path coverage** for critical functions (sales, price changes)
 
-#### 3.2.3 Experience-based testing
-- **V-proof testing** - searching for medium bugs (SQL injection, XSS, CSRF)
-- **Exploratory testing** - exploratory testing for new features
 ### 3.3 Test Data
 
 ### 3.4 Defect Management
