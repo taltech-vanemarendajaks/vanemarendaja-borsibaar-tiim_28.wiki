@@ -42,11 +42,22 @@ The test scope clearly defines which parts and functionalities of the applicatio
 
 ### 2.1 In Scope
 
-- Mis on testimise sees.
+| **Authentication** | Google OAuth2 login, JWT token management, session handling |  
+| **User Management** | User onboarding, profile management | 
+| **Organizations** | CRUD operations for organizations, organization selection | 
+| **Product Management** | Creating, modifying, and deleting products and categories | 
+| **Inventory Management** | Stock level tracking, adding/removing products, transaction history | 
+| **Point of Sale (POS)** | Creating sales transactions, shopping cart management, transaction history | 
+| **Dynamic Pricing** | Automatic price adjustment based on demand (PriceCorrectionJob) | 
+| **Public View** | Real-time display of drink prices in stock market style | 
+| **API Endpoints** | All REST API endpoints (positive and negative scenarios) |
 
 ### 2.2 Out of Scope
 
-- Mis jääb teadlikult välja
+| **Google OAuth2 service internal logic** | Third-party service whose testing is outside our control. |
+| **Stress Testing** | Extreme load testing requires specialized tools and resources not included in this project scope. |
+| **Infrastructure Testing** | Testing of servers, network connections, and operating systems is outside the application testing scope. |
+| **Mobile Application Testing** | The project does not include a separate mobile application. |
 
 ---
 
@@ -55,8 +66,44 @@ The test scope clearly defines which parts and functionalities of the applicatio
 ### 3.1 Strategy
 
 We use a combined approach that includes both manual and automated testing. According to testing principles, it is important to start testing as early as possible, since the cost of fixing defects increases exponentially in later phases
-### 3.2 Test Design Techniques
 
+**Testing principles:**
+1. **Early testing** - testing starts during code writing (unit tests)
+2. **Bug clustering** - we focus on the most critical components (sales, prices, warehouse)
+3. **Pesticide control paradox** - we update tests regularly to find new bugs
+4. **Context-sensitive testing** - we adapt the testing approach to the component
+5. **Absence of bugs does not mean quality** - we also check non-functional requirements
+6. **Impossibility of complete testing** - we focus on risk-based testing
+7. **Bugs found in the early phase are cheaper** - CI/CD pipeline with automated tests
+
+**Types of tests:**
+- **Automated tests**: Unit tests, integration tests (JUnit, Mockito?????)
+- **Manual tests**: UI testing, usability testing
+- **UI tests ?????  E2E
+
+### 3.2 Test Design Techniques
+#### 3.2.1 Black-box techniques
+- **Equivalence class distribution**
+- Price inputs: negative, zero, positive, very large
+- Quantities: negative, zero, positive, more than stock
+- String lengths: empty, normal, max length, too long
+
+- **Boundary Value Analysis**
+- Price boundaries: minPrice, minPrice-0.01, maxPrice, maxPrice+0.01
+- Quantity boundaries: 0, 1, stock, stock+1
+- String lengths: 0, 1, 120 (max), 121
+
+- **Decision tables**
+- User roles and allowed operations
+- Price correction under different conditions
+
+#### 3.2.2 White-box techniques
+- **Code coverage** (goal: >80% actual coverage)
+- **Path coverage** for critical functions (sales, price changes)
+
+#### 3.2.3 Experience-based testing
+- **V-proof testing** - searching for medium bugs (SQL injection, XSS, CSRF)
+- **Exploratory testing** - exploratory testing for new features
 ### 3.3 Test Data
 
 ### 3.4 Defect Management
