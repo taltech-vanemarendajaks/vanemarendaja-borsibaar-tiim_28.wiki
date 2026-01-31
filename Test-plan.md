@@ -90,7 +90,12 @@ We use a combined approach that includes both manual and automated testing. Acco
 
 ## 7. Roles and Responsibilities
 
----
+| Role | Person | Main Responsibilities |
+|------|-----------|----------------------|
+| **Developer** || Writing unit and integration tests, fixing defects, code reviews |
+| **Tester** || Preparing test plan, conducting system testing, reporting defects |
+| **Team Lead** || Coordinating testing, resource planning, reporting |
+
 
 ## 8. Risks and Assumptions
 
