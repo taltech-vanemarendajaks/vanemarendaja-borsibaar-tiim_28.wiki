@@ -179,7 +179,7 @@ Testing focuses on testing the interfaces of the system under test and other sys
 ## 8. Risks and Assumptions
 
 ### 8.1 Risks
-
+| Risk | Probability | Impact | Mitigation Measure |
 |------|-------------|--------|-------------------|
 | **Time Constraints** | Medium | High | Risk-based test prioritization, testing critical features first |
 | **Changing Requirements** | Medium | Medium | Continuous communication with team, regular updates to test plan and cases |
