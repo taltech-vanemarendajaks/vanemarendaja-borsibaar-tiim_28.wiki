@@ -116,33 +116,55 @@ We use a combined approach that includes both manual and automated testing. Acco
 ## 4. Testing Levels
 
 ### 4.1 Unit Testing
-
+Test individual components (methods, classes) in isolation to find defects as early as possible in the development phase.
 ### 4.2 Integration Testing
-
+Test the interaction between components and modules, focusing on interfaces and data exchange.
 ### 4.3 System Testing
-
+Test the entire integrated system for compliance with functional and non-functional requirements.
 ### 4.4 System Integration Testing
-
+Testing focuses on testing the interfaces of the system under test and other systems and external services
 ### 4.5 Acceptance Testing
-
+Ensure system compliance with business requirements and readiness for deployment. 
 ---
 
 ## 5. Entry and Exit Criteria
 
 ### 5.1 Entry Criteria
+Testing begins when the following conditions are met:
+
+| No. | Criterion | Responsible |
+|-----|-----------|-------------|
+| 1 | Test plan is prepared and approved | Tester |
+| 2 | Feature to be tested is developed and has passed code review | Developer |
+| 3 | Code is deployed to test environment | Developer |
+| 4 | All unit tests have passed successfully | Developer |
+| 5 | Test environment is stable and configured | Developer |
+| 6 | Test data is prepared | Tester |
 
 ### 5.2 Exit Criteria
 
----
+Testing is considered complete when the following conditions are met:
+
+| No. | Criterion | Metric |
+|-----|-----------|--------|
+| 1 | All planned test cases have been executed | 100% test case execution |
+| 2 | Test case pass rate | ≥95%??????? of test cases passed successfully |
+| 3 | Critical defects | 0 open Blocker/Critical priority defects |
+| 4 | High priority defects | All High priority defects fixed and verified |
+| 5 | Testing documentation | Test summary report prepared |
 
 ## 6. Test Environment
 
-### 6.1 Hardware/Software
+Testing focuses on testing the interfaces of the system under test and other systems and external services
 
-### 6.2 Deployment Setup
-
-### 6.3 Tools
-
+| Component | Specification |
+|-----------|---------------|
+| **Operating System** | Linux (Ubuntu 24.04.1 LTS |
+| **Database** | PostgreSQL 15+ |
+| **Web Server** | Nginx (reverse proxy) |
+| **Backend** | Java 21, Spring Boot 3.5.5 |
+| **Frontend** | Node.js 22+, Next.js 15 |
+| **Containerization** | Docker, Docker Compose |
 ---
 
 ## 7. Roles and Responsibilities
@@ -158,10 +180,30 @@ We use a combined approach that includes both manual and automated testing. Acco
 
 ### 8.1 Risks
 
+|------|-------------|--------|-------------------|
+| **Time Constraints** | Medium | High | Risk-based test prioritization, testing critical features first |
+| **Changing Requirements** | Medium | Medium | Continuous communication with team, regular updates to test plan and cases |
+| **Test Environment Instability** | Low | High | Early environment setup and validation, use of Docker containers |
+| **Insufficient Test Data Coverage** | Medium | Medium | Development of test data strategy, early data generation |
+| **Team Member Absence** | Low | Medium | Knowledge sharing within team, up-to-date documentation |
+| **Third-Party Service Unavailability** | Low | High | Use of mock objects in testing (e.g., Google OAuth2) |
+
 ### 8.2 Assumptions
 
----
+The test plan is based on the following assumptions:
+
+1. **Resources:** Sufficient time and team members are available for testing.
+2. **Availability:** Developers are available for fixing defects during the testing period.
+3. **Environment:** Test environment is stable and meets technical requirements.
+4. **Documentation:** Requirements and specifications are available and up-to-date.
+5. **Tools:** All necessary testing tools are available and licensed.
 
 ## 9. Test Deliverables
 
-- Test plan (see dokument)
+| Deliverable | Description | Responsible | Deadline |
+|-------------|-------------|-------------|----------|
+| **Test Plan** | This document describing testing strategy and processes | Tester | Before testing begins |
+| **Test Cases** | Detailed test cases with steps, expected results, and criteria | Tester | Before testing begins |
+| **Automated Tests** | Unit, integration, and E2E tests in codebase | Developer | Continuous |
+| **Defect Reports** | Descriptions of found defects in GitHub Issues system | Tester | During testing |
+| **Test Summary Report** | Summary of testing results and quality assessment | Tester | End of testing |
