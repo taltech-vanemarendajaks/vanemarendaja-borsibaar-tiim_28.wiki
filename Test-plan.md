@@ -180,7 +180,7 @@ Testing focuses on testing the interfaces of the system under test and other sys
 
 ### 8.1 Risks
 | Risk | Probability (1 - low, 5 - high) | Impact (1 - low, 5 - high) | Risk score | Mitigation Measure |
-|------|-------------|--------|-------------------|
+|------|-------------|---------|--------|-------------------|
 | **Time Constraints** | 3 | 5 | 15 | Risk-based test prioritization, testing critical features first |
 | **Changing Requirements** | 3 | 3 | 9 | Sprint reviews with team, pair testing, regular updates to test plan and cases |
 | **Test Environment Instability** | 2 | 5 | 10 | Early environment setup and validation, use of Docker containers |
