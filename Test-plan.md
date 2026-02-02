@@ -191,6 +191,7 @@ Testing focuses on testing the interfaces of the system under test and other sys
 | **Different stations (bar terminal, customer screens, mobile app) show different prices** | 3 | 5 | 15 | Integration tests, real-time synchronization checks, API contract testing |
 | **Multiple orders placed at the same time cause incorrect price updates** | 3 | 5 | 15 | Load testing, race-condition testing, database transaction validation |
 | **Delayed Price Updates** | 3 | 4 | 12 | Performance testing, latency monitoring, event-driven update tests |
+| **Drink price at payment is different from price at order** | 3 | 5 | 15 | End-to-end testing, audit logging of prices |
 
 
 
@@ -204,6 +205,23 @@ The test plan is based on the following assumptions:
 3. **Environment:** Test environment is stable and meets technical requirements.
 4. **Documentation:** Requirements and specifications are available and up-to-date.
 5. **Tools:** All necessary testing tools are available and licensed.
+
+### 8.3 Testing focus
+
+Based on the identified risks and their risk scores, the following system components are considered **higher risk** and therefore receive **increased testing attention**:
+
+1. Time Constraints:
+Limited testing time increases the risk that critical defects remain undetected, making it necessary to prioritize testing of the most business-critical and high-risk functionalities.
+
+2. Different stations (bar terminal, customer screens, mobile app) show different prices:
+Price inconsistencies across systems can lead to customer confusion, billing disputes, and loss of trust, requiring thorough integration and synchronization testing.
+
+3. Multiple orders placed at the same time cause incorrect price updates:
+Concurrent order processing introduces a high risk of race conditions and data inconsistencies, which can directly affect price accuracy and system reliability.
+
+4. Drink price at payment is different from price at order:
+Mismatches between displayed and charged prices have a direct financial and customer satisfaction impact, making end-to-end testing of the order and payment flow critical.
+
 
 ## 9. Test Deliverables
 
