@@ -25,15 +25,15 @@ Börsibaar is a full-stack web application. The Application enables inventory ma
 The purpose of this test plan is to ensure the quality of the Börsibaar application and its compliance with requirements. Testing is a way to assess software quality and reduce the risk of software failures. 
 
 Specific testing objectives are as follows:
-| No. | Objective | Description |
-|-----|-----------|-------------|
-| 1 | Functionality Testing | Ensure that all core functions (warehouse management, sales, dynamic pricing, authentication) work as required |
-| 2 | Database Integrity | Verify that the database maintains data integrity and consistency across all operations |
-| 3 | Security Testing | Verify that authentication, authorization, and organization isolation are working correctly |
-| 4 | Performance Testing | Evaluate system performance under high load, especially with dynamic pricing and concurrent transactions |
-| 5 | User Interface Usability | Ensure that the frontend is intuitive and responsive |
-| 6 | Integration Testing | Verify that the frontend, backend, and database communicate correctly |
-| 7 | Regression Prevention | Ensure that new changes do not break existing functionality |
+| No. | Objective | Description | Functional / Business Context | 
+|-----|-----------|-------------|-------------------------------|
+| 1 | Functionality Testing | Ensure that all core functions (warehouse management, sales, dynamic pricing, authentication) work as required | | Core business logic depends on correct dynamic pricing and order processing; functional errors directly affect revenue and customer trust |
+| 2 | Database Integrity | Verify that the database maintains data integrity and consistency across all operations | Sales history and pricing calculations rely on accurate and consistent data; data corruption can lead to incorrect prices and reporting |
+| 3 | Security Testing | Verify that authentication, authorization, and organization isolation are working correctly | Unauthorized access could allow price manipulation or access to sensitive sales data, causing financial and reputational damage | 
+| 4 | Performance Testing | Evaluate system performance under high load, especially with dynamic pricing and concurrent transactions | The application must support real-time price updates during peak bar hours to preserve the stock-market–style experience |
+| 5 | User Interface Usability | Ensure that the frontend is intuitive and responsive | Customers and staff must clearly understand current prices and changes to avoid confusion and ordering errors | 
+| 6 | Integration Testing | Verify that the frontend, backend, and database communicate correctly | Price calculations and updates must remain consistent across all stations (bar terminals, customer screens, mobile devices) |
+| 7 | Regression Prevention | Ensure that new changes do not break existing functionality | Frequent adjustments to pricing logic or UI can unintentionally affect core functionality, making regression testing critical |
 ---
 
 ## 2. Test Scope
