@@ -187,10 +187,10 @@ Testing focuses on testing the interfaces of the system under test and other sys
 | **Insufficient Test Data Coverage** | 3 | 4 | 12 | Development of test data strategy, early data generation |
 | **Team Member Absence** | 2 | 3 | 6 | Knowledge sharing within team, up-to-date documentation |
 | **Third-Party Service Unavailability** | 2 | 5 | 10 | Use of mock objects in testing (e.g., Google OAuth2) |
-| ** Drink prices are calculated incorrectly when demand changes ** | 2 | 5 | 10 | Unit tests for pricing algorithm, boundary value testing, simulation of high/low demand scenarios |
-| ** Different stations (bar terminal, customer screens, mobile app) show different prices | 3 | 5 | 15 | Integration tests, real-time synchronization checks, API contract testing |
-| ** Multiple orders placed at the same time cause incorrect price updates ** | 3 | 5 | 15 | Load testing, race-condition testing, database transaction validation |
-| ** Delayed Price Updates ** | 3 | 4 | 12 | Performance testing, latency monitoring, event-driven update tests |
+| **Drink prices are calculated incorrectly when demand changes** | 2 | 5 | 10 | Unit tests for pricing algorithm, boundary value testing, simulation of high/low demand scenarios |
+| **Different stations (bar terminal, customer screens, mobile app) show different prices** | 3 | 5 | 15 | Integration tests, real-time synchronization checks, API contract testing |
+| **Multiple orders placed at the same time cause incorrect price updates** | 3 | 5 | 15 | Load testing, race-condition testing, database transaction validation |
+| **Delayed Price Updates** | 3 | 4 | 12 | Performance testing, latency monitoring, event-driven update tests |
 
 
 
