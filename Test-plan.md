@@ -79,9 +79,9 @@ We use a combined approach that includes both manual and automated testing. Acco
 7. **Bugs found in the early phase are cheaper** - CI/CD pipeline with automated tests
 
 **Types of tests:**
-- **Automated tests**: Unit tests, integration tests (JUnit, Mockito?????)
+- **Automated tests**: Unit tests, integration tests (JUnit, Mockito)
 - **Manual tests**: UI testing, usability testing
-- **UI tests ?????  E2E
+- **UI tests**: Load performance, responsive design, browser compatibility.  E2E
 
 ### 3.2 Test Design Techniques
 
@@ -148,7 +148,7 @@ Testing is considered complete when the following conditions are met:
 | No. | Criterion | Metric |
 |-----|-----------|--------|
 | 1 | All planned test cases have been executed | 100% test case execution |
-| 2 | Test case pass rate | ≥95%??????? of test cases passed successfully |
+| 2 | Test case pass rate | ≥95% of test cases passed successfully |
 | 3 | Critical defects | 0 open Blocker/Critical priority defects |
 | 4 | High priority defects | All High priority defects fixed and verified |
 | 5 | Testing documentation | Test summary report prepared |
