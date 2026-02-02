@@ -109,7 +109,28 @@ We use a combined approach that includes both manual and automated testing. Acco
 
 ### 3.3 Test Data
 
+The purpose of test data management is to ensure that testing is performed using realistic, controlled, and repeatable data that reflects real-world usage of the stock-market–style bar application.
+Test data supports validation of dynamic pricing logic, order processing, concurrent transactions, and reporting accuracy.
+
+The following types of test data are used during testing:
+- Product Data: Drink definitions, base prices, minimum and maximum price limits, and stock levels.
+- Pricing Data: Historical sales data used to influence dynamic pricing calculations.
+- Order and Transaction Data: Single and concurrent orders with varying quantities and timing.
+- User and Role Data: Test users representing different roles (e.g. bartender, administrator, customer).
+- Configuration Data: Pricing rules, thresholds, and system configuration parameters.
+
 ### 3.4 Defect Management
+
+Defects are identified during all testing activities, including unit testing, integration testing, end-to-end testing, performance testing, and exploratory testing.
+When a defect is detected, it is reported in the backlog and during sprint meetings with sufficient detail to allow reproduction and analysis.
+
+Each defect report includes:
+- A clear and descriptive title
+- Steps to reproduce the defect
+- Expected result and actual result
+- Affected system component (e.g. pricing logic, order processing, UI)
+- Environment information (test environment, browser/device if applicable)
+- Severity and priority classification
 
 ---
 
