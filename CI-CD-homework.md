@@ -19,7 +19,7 @@
 - Get existing workflow working
 - Bonus: modify to use Docker registry instead of tar.gz
 
-**Step 5: HTTPS (if available)
+**Step 5: HTTPS (if available)**
 - Install Certbot
 - Get certificate for your domain
 
